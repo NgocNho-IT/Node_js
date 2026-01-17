@@ -1,0 +1,141 @@
+{
+  "OSType": "Windows_NT",
+  "OSPlatform": "win32",
+  "OSArch": "x64",
+  "RAM": 16850268160,
+  "UsedRAM": 9767559168,
+  "CPU": [
+    {
+      "model": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+      "speed": 2688,
+      "times": {
+        "user": 8216031,
+        "nice": 0,
+        "sys": 9931171,
+        "idle": 248199687,
+        "irq": 2939437
+      }
+    },
+    {
+      "model": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+      "speed": 2688,
+      "times": {
+        "user": 7034484,
+        "nice": 0,
+        "sys": 4380593,
+        "idle": 254931765,
+        "irq": 304281
+      }
+    },
+    {
+      "model": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+      "speed": 2688,
+      "times": {
+        "user": 15590843,
+        "nice": 0,
+        "sys": 11634078,
+        "idle": 239121937,
+        "irq": 1223953
+      }
+    },
+    {
+      "model": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+      "speed": 2688,
+      "times": {
+        "user": 8875140,
+        "nice": 0,
+        "sys": 6097843,
+        "idle": 251373875,
+        "irq": 279890
+      }
+    },
+    {
+      "model": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+      "speed": 2688,
+      "times": {
+        "user": 10525953,
+        "nice": 0,
+        "sys": 5875843,
+        "idle": 249945062,
+        "irq": 373109
+      }
+    },
+    {
+      "model": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+      "speed": 2688,
+      "times": {
+        "user": 6679093,
+        "nice": 0,
+        "sys": 5366093,
+        "idle": 254301671,
+        "irq": 267328
+      }
+    },
+    {
+      "model": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+      "speed": 2688,
+      "times": {
+        "user": 8387265,
+        "nice": 0,
+        "sys": 5108796,
+        "idle": 252850796,
+        "irq": 368234
+      }
+    },
+    {
+      "model": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+      "speed": 2688,
+      "times": {
+        "user": 6732031,
+        "nice": 0,
+        "sys": 3736953,
+        "idle": 255877875,
+        "irq": 247234
+      }
+    },
+    {
+      "model": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+      "speed": 2688,
+      "times": {
+        "user": 6609500,
+        "nice": 0,
+        "sys": 4136140,
+        "idle": 255601218,
+        "irq": 328968
+      }
+    },
+    {
+      "model": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+      "speed": 2688,
+      "times": {
+        "user": 5421703,
+        "nice": 0,
+        "sys": 3383984,
+        "idle": 257541171,
+        "irq": 243734
+      }
+    },
+    {
+      "model": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+      "speed": 2688,
+      "times": {
+        "user": 11264734,
+        "nice": 0,
+        "sys": 5604109,
+        "idle": 249478000,
+        "irq": 346140
+      }
+    },
+    {
+      "model": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+      "speed": 2688,
+      "times": {
+        "user": 6141015,
+        "nice": 0,
+        "sys": 3417578,
+        "idle": 256788250,
+        "irq": 246203
+      }
+    }
+  ]
+}
